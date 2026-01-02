@@ -10,7 +10,6 @@ st.set_page_config(page_title="AKÜ Jeofizik Analiz Pro", layout="wide", page_ic
 
 # --- BAŞLIK VE İMZA ---
 st.title("🛰️ AKÜ - Yer Altı Elektromanyetik Sinyal Analiz Sistemi")
-st.markdown("**Proje Yöneticisi:** Cemil SOYAK Bölüm: Coğrafya")
 st.markdown("---")
 
 # --- SESSION STATE (HAFIZA) ---
